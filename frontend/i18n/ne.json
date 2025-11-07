@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "home": "घर",
+    "products": "उत्पादनहरू",
+    "cart": "कार्ट",
+    "profile": "प्रोफाइल",
+    "login": "लगइन",
+    "logout": "लगआउट",
+    "register": "दर्ता",
+    "admin": "एडमिन"
+  },
+  "home": {
+    "title": "नेपालईकममा स्वागत छ",
+    "subtitle": "नेपालमा आपको भरोसेमन्द अनलाइन खरिद गन्तव्य",
+    "shopNow": "अहिले खरिद गर्नुहोस्",
+    "featuredProducts": "विशेष उत्पादनहरू",
+    "categories": "श्रेणीहरू"
+  },
+  "products": {
+    "title": "सबै उत्पादनहरू",
+    "category": "श्रेणी",
+    "price": "मूल्य",
+    "addToCart": "कार्टमा थप्नुहोस्",
+    "addToWishlist": "इच्छा सूचीमा थप्नुहोस्",
+    "removeFromWishlist": "इच्छा सूचीबाट हटाउनुहोस्",
+    "stock": "स्टकमा छ",
+    "outOfStock": "स्टक बाहिर",
+    "rating": "रेटिङ",
+    "reviews": "समीक्षाहरू"
+  },
+  "cart": {
+    "title": "खरिद कार्ट",
+    "empty": "तपाईंको कार्ट खाली छ",
+    "total": "जम्मा",
+    "checkout": "चेकआउट",
+    "remove": "हटाउनुहोस्",
+    "quantity": "मात्रा"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "shippingInfo": "ढुवानी जानकारी",
+    "paymentMethod": "भुक्तानी विधि",
+    "orderSummary": "अर्डर सारांश",
+    "placeOrder": "अर्डर गर्नुहोस्",
+    "selectPayment": "भुक्तानी विधि छनोट गर्नुहोस्",
+    "esewa": "ईसेवा"
+  },
+  "auth": {
+    "loginTitle": "लगइन",
+    "registerTitle": "दर्ता",
+    "email": "इमेल",
+    "password": "पासवर्ड",
+    "name": "नाम",
+    "phone": "फोन",
+    "address": "ठेगाना",
+    "submit": "पेश गर्नुहोस्",
+    "alreadyHaveAccount": "पहिले नै खाता छ?",
+    "dontHaveAccount": "खाता छैन?",
+    "forgotPassword": "पासवर्ड बिर्सनुभयो?"
+  },
+  "profile": {
+    "title": "मेरो प्रोफाइल",
+    "edit": "प्रोफाइल सम्पादन गर्नुहोस्",
+    "orders": "मेरा अर्डरहरू",
+    "wishlist": "मेरो इच्छा सूची",
+    "update": "प्रोफाइल अपडेट गर्नुहोस्"
+  },
+  "orders": {
+    "title": "मेरा अर्डरहरू",
+    "orderId": "अर्डर आइडी",
+    "date": "मिति",
+    "status": "स्थिति",
+    "total": "जम्मा",
+    "view": "विवरण हेर्नुहोस्",
+    "pending": "बाँकी",
+    "processing": "प्रक्रियामा",
+    "delivered": "डेलिभर गरियो",
+    "cancelled": "रद्द गरियो"
+  },
+  "admin": {
+    "dashboard": "ड्यासबोर्ड",
+    "products": "उत्पादनहरू",
+    "orders": "अर्डरहरू",
+    "users": "प्रयोगकर्ताहरू",
+    "analytics": "विश्लेषण",
+    "addProduct": "उत्पादन थप्नुहोस्",
+    "editProduct": "उत्पादन सम्पादन गर्नुहोस्",
+    "deleteProduct": "उत्पादन मेटाउनुहोस्",
+    "totalSales": "जम्मा बिक्री",
+    "totalOrders": "जम्मा अर्डरहरू",
+    "totalProducts": "जम्मा उत्पादनहरू",
+    "totalUsers": "जम्मा प्रयोगकर्ताहरू"
+  }
+}
+
